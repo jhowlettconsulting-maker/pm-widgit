@@ -1,0 +1,59 @@
+- generic [active] [ref=e1]:
+  - iframe [ref=e3]:
+    - main [ref=f1e2]:
+      - article [ref=f1e3]:
+        - generic [ref=f1e5]: Field Report No. 05·A Self-Diagnostic for Property Managers
+        - heading "Where the verified RSF number actually lives in your building's documentation system." [level=1] [ref=f1e6]
+        - generic [ref=f1e7]:
+          - generic [ref=f1e8]: Documentation Track
+          - generic [ref=f1e9]:
+            - generic [ref=f1e10]:
+              - generic [ref=f1e11]: "01"
+              - generic [ref=f1e12]: Verified Baseline
+              - generic [ref=f1e13]: Confirm the original measured RSF source.
+            - generic [ref=f1e14]:
+              - generic [ref=f1e15]: "02"
+              - generic [ref=f1e16]: "[ Where the baseline lives ]"
+            - generic [ref=f1e17]:
+              - generic [ref=f1e18]: "03"
+              - generic [ref=f1e19]: "[ What's changed ]"
+              - generic [ref=f1e20]: Identify changes since baseline.
+            - generic [ref=f1e21]:
+              - generic [ref=f1e22]: "04"
+              - generic [ref=f1e23]: "[ How changes route ]"
+              - generic [ref=f1e24]: Map the route each change takes.
+            - generic [ref=f1e25]:
+              - generic [ref=f1e26]: "05"
+              - generic [ref=f1e27]: "[ What a request finds ]"
+              - generic [ref=f1e28]: Define what the next request surfaces.
+            - generic [ref=f1e29]:
+              - generic [ref=f1e30]: "06"
+              - generic [ref=f1e31]: "[ Today's state ]"
+              - generic [ref=f1e32]: Name the current documentation state.
+        - generic [ref=f1e33]:
+          - generic [ref=f1e34]: Reading 01 — Where the verified RSF number sits today
+          - generic [ref=f1e35]: select all that apply
+          - generic [ref=f1e36]: The verified RSF number doesn't disappear — it gets placed somewhere. Identify every location a current request could pull from.
+        - generic [ref=f1e39]:
+          - button "Closing folder Sitting with the acquisition documents, where it was filed at deal close." [ref=f1e40] [cursor=pointer]:
+            - generic [ref=f1e41]: Closing folder
+            - generic [ref=f1e42]: Sitting with the acquisition documents, where it was filed at deal close.
+          - button "Lease administration It became the figure on the rent roll, and that's where it's pulled from." [ref=f1e43] [cursor=pointer]:
+            - generic [ref=f1e44]: Lease administration
+            - generic [ref=f1e45]: It became the figure on the rent roll, and that's where it's pulled from.
+          - button "Architect's plan set Living in the floor plans the architect maintains and updates." [ref=f1e46] [cursor=pointer]:
+            - generic [ref=f1e47]: Architect's plan set
+            - generic [ref=f1e48]: Living in the floor plans the architect maintains and updates.
+          - button "It would take a minute The original verified RSF number would require some looking to surface." [ref=f1e49] [cursor=pointer]:
+            - generic [ref=f1e50]: It would take a minute
+            - generic [ref=f1e51]: The original verified RSF number would require some looking to surface.
+        - generic [ref=f1e52]:
+          - button "← Back" [disabled]
+          - button "Continue →" [disabled]:
+            - generic: Continue
+            - generic: →
+        - generic [ref=f1e53]: 01/05
+      - generic [ref=f1e54]:
+        - generic [ref=f1e55]: Stevenson Systems
+        - generic [ref=f1e56]: Measure once · Manage forever
+  - alert [ref=e4]
